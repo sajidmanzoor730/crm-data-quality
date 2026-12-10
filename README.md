@@ -38,3 +38,7 @@ The script writes `output/crm_cleaned.csv` and prints row counts, duplicate remo
 ## Important implementation note
 
 The script intentionally does not perform external enrichment. It compares its deterministic result with the published clean dataset; any remaining differences are documented as values present in the published output but not inferred by the rule-based cleaner.
+
+## Cleanup review
+
+Reconcile the raw and cleaned row counts with the reported duplicate removals. Inspect representative duplicate groups and invalid-email flags before interpreting the cleaned dataset; preserve the original input.
