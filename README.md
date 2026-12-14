@@ -42,3 +42,6 @@ The script intentionally does not perform external enrichment. It compares its d
 ## Cleanup review
 
 Reconcile the raw and cleaned row counts with the reported duplicate removals. Inspect representative duplicate groups and invalid-email flags before interpreting the cleaned dataset; preserve the original input.
+
+<!-- Maintenance verification guidance -->
+**Verification checklist:** Compare null, blank and duplicate identifiers separately; preserve raw input and report rejected rows before applying corrections.
